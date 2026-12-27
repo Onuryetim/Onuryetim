@@ -54,13 +54,13 @@ WEB PAGE 2
 
 
 
-![Uygulama Ekran Görüntüsü](figure/lipo.png)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/lipo.png)
 
 
 
 MENU DESIGN 
 
-![Uygulama Ekran Görüntüsü](figure/lipo_menu.png)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/lipo_menu.png)
 
 
 COMPUTER INTERFACE
@@ -76,7 +76,7 @@ COMPUTER INTERFACE
 
 
 
-![Uygulama Ekran Görüntüsü](figure/Lipo4.jpg)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/Lipo4.jpg)
 
 
 
