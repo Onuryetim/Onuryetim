@@ -41,12 +41,12 @@
 
 WEB PAGE 1
 
-![Uygulama Ekran Görüntüsü](figure/smartCleaningRobot_mobile_app.PNG)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/smartCleaningRobot_mobile_app.PNG)
 
 
 WEB PAGE 2
 
-![Uygulama Ekran Görüntüsü](figure/webpage_2%20.PNG)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/webpage_2%20.PNG)
 
 
 ## LI-ION / LI-PO CHARGING AND TRACKING SYSTEM
