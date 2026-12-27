@@ -21,6 +21,8 @@
 
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+
 ##- 👀 PROJECTS
 
 - SMART CLEANING ROBOT
@@ -34,7 +36,7 @@
 ## SMART CLEANING ROBOT
 
 
-![Uygulama Ekran Görüntüsü](figure/smartCleaningRobot.png)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/smartCleaningRobot.png)
 
 
 WEB PAGE 1
