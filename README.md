@@ -89,6 +89,10 @@ COMPUTER INTERFACE
 ![Uygulama Ekran Görüntüsü](https://raw.githubusercontent.com/Onuryetim/PROJECTS/main/figure/ir_remote_rgb_3.png)
 
 
+## MOTOR DRIVER CIRCUIT
+
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/Motor_Driver.png)
+
 
 ## SMART COMBI AUTOMATION 
 
