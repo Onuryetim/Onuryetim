@@ -98,7 +98,7 @@ COMPUTER INTERFACE
 
 
 
-![Uygulama Ekran Görüntüsü](figure/otomasyon.png)
+![Uygulama Ekran Görüntüsü](https://github.com/Onuryetim/PROJECTS/blob/main/figure/otomasyon.png)
 
 
 v2.0 Beta 
