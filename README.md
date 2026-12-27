@@ -16,17 +16,12 @@
 <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>     
 </p>  
 
-### 🏆GitHub Trophies
-<p align="left"> <img src="https://github-profile-trophy.vercel.app/?username=onuryetim&theme=discord&no-frame=false&no-bg=true&margin-w=4" /> </p>
-<p align="left"> <img src="https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg"/> </p>
-
-
 ### ✍️Random Dev Quote
 <p align="left"> <img src="https://quotes-github-readme.vercel.app/api?theme=algolia"/> </p>
 
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-## PROJECTS
+##- 👀 PROJECTS
 
 - SMART CLEANING ROBOT
 - LI-ION / LI-PO CHARGING AND TRACKING SYSTEM
